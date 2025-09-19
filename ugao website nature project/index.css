@@ -1,0 +1,255 @@
+body{
+    scroll-behavior:smooth;
+}
+
+nav ul li{
+    list-style: none;
+}
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    
+}
+nav{
+    background-color: rgb(249, 201, 208);
+}
+.nav1{
+    background-color: green;
+    color: white;
+    height: 30px;
+}
+.nav1 ul li{
+    list-style: none;
+}
+.nav1 ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.home{
+    background-image: url(./image/MonoonPlants.webp);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    height: 80vh;
+}
+.section1{
+    background-color: yellow;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.section1 button{
+    background-color: green;
+    width: 200px;
+    height: 40px;
+    color: white;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+}
+.section2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+.para{
+    display: flex;
+    font-size: 25px;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+.section3{
+    display: flex;
+    justify-content: space-around;
+    font-size: 23px;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.section4{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.section4 h4{
+    text-decoration: line-through;
+    color: green;
+    font-weight:1000;
+}
+.section4 p{
+    color: green;
+    line-height: 18px;
+    font-weight:1000;
+
+}
+
+
+.section4 h3{
+font-size: 25px;
+align-items: center;
+
+}
+.section4  button{
+    align-items: center; 
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    padding: 5px;
+    background-color:green;
+}
+
+/* section 5 */
+.section5{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.section5 h4{
+    text-decoration: line-through;
+    color: green;
+    font-weight:1000;
+}
+.section5 p{
+    color: green;
+    line-height: 18px;
+    font-weight:1000;
+
+}
+
+
+.section5 h3{
+font-size: 25px;
+align-items: center;
+
+}
+.section5  button{
+    align-items: center; 
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    padding: 5px;
+    background-color:green;
+}
+
+/* .section6 */
+.section6{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.section6 h4{
+    text-decoration: line-through;
+    color: green;
+    font-weight:1000;
+}
+.section6 p{
+    color: green;
+    line-height: 18px;
+    font-weight:1000;
+
+}
+
+
+.section6 h3{
+font-size: 25px;
+align-items: center;
+
+}
+.section6  button{
+    align-items: center; 
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    padding: 5px;
+    background-color:green;
+}
+
+/* footer image */
+#img{
+    margin-top: 60px;
+    text-align: center;
+}
+.footer{
+    background-image: url(Sitout_Area_Final-2.webp);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    height: 80vh;
+}
+
+/* footer 1 */
+#alpha{
+font-size: 35px;
+text-align: center;
+}
+
+.footer1{
+    height: 200px;
+    width: 100%;
+    font-size: 30px;
+    display: flex;
+    justify-content: space-around;
+    background-color: whitesmoke;
+    
+}
+
+/* footer 2 */
+.footer2{
+    background-image: url(ugao.webp);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    height: 80vh;
+}
+
+
+/* footer 3 */
+.footer3 h1{
+    text-align: center;
+
+}
+
+.footer3 p{
+    text-align: center;
+    font-size: 20px;
+    height: 200px;
+}
+
+.footer3{
+    margin-top: 40px;
+    background-color: whitesmoke;
+}
+
+
+/* footer 4 */
+
+
+.ch2{
+   margin-top: 200px; 
+    margin-left: 50px;
+    font-size: 20px;
+}
+.ch2 button{
+    background-color: green;
+    color: white;
+    font-size: 25px;
+}
+.footer4{
+    display: flex;
+    gap: 30px;
+  justify-content: space-around; 
+}
+
+
+.footer5{
+    font-size: larger;
+}
+
